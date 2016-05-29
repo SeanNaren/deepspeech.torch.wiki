@@ -1,5 +1,6 @@
 **Getting started**
 * [[Installation]]
+* [[AN4 Setup]]
 
 **General Guide (Coming soon)**
 * [[Architecture]]
