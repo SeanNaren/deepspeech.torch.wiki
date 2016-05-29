@@ -18,5 +18,6 @@ chmod +x prepare.sh
 ./prepare.sh
 ```
 
-You can now start training using [AN4CTCTrain](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/AN4CTCTrain) then evaluation using [AN4CTCTest](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/AN4CTCTest).
+How to run is explained [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Running).
+
 Implementation of the dataset and how to attach a new dataset is explained [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Dataset).
