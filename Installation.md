@@ -105,9 +105,9 @@ luarocks install dpnn
 
 For cuDNN V5 you need to create an account, follow install instructions [here](https://developer.nvidia.com/cudnn). Make sure to install V5.
 
-Once you have completed the above installation, Install lua bindings for [cudnn R5](https://github.com/soumith/cudnn.torch/tree/R5):
+Once you have completed the above installation, Install lua bindings for [cudnn R5](https://github.com/soumith/cudnn.torch/):
 ```
-luarocks install https://raw.githubusercontent.com/SeanNaren/CTCSpeechRecognition/master/rocks/cudnn-scm-1.rockspec
+luarocks install https://raw.githubusercontent.com/soumith/cudnn.torch/master/cudnn-scm-1.rockspec
 ```
 
 Finally clone the repository to access the repo:
