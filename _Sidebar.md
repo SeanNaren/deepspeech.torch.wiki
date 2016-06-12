@@ -15,7 +15,7 @@
     * [[Preparation of Dataset]]
     * [[Mapper]]
     * [[Loader]]
-    * [[Custom Datasets]]
+    * [[Adding Custom Datasets]]
   * [[Training]]
     * [[AN4CTCTrain]]
     * [[Network]]
