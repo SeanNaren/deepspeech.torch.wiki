@@ -1,0 +1,3 @@
+It is common in speech recognition to use [Word Error Rate](https://en.wikipedia.org/wiki/Word_error_rate) to determine the performance of the network. This is also the measurement used in the DeepSpeech2 paper by Baidu.
+
+The project uses the same measurement however our testing/validation set is the AN4 test dataset. When scaled up, a bigger general dataset should be used for validation/evaluation however for the purpose of example the AN4 dataset suffices. The Levensteins distance is used to calculate the word error rate and the implementation can be seen in the [Evaluator](https://github.com/SeanNaren/CTCSpeechRecognition/blob/master/Evaluator.lua) script.
