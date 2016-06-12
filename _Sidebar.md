@@ -5,7 +5,7 @@
 
 **[[General Guide]] (Coming soon)**
 * [[Architecture]]
-* [[Dataset]]
+* [[AN4 Dataset]]
 * [[Evaluation]]
 * [[Validation]]
 
@@ -15,7 +15,7 @@
     * [[Preparation of Dataset]]
     * [[Mapper]]
     * [[Loader]]
-    * [[Custom Dataset]]
+    * [[Custom Datasets]]
   * [[Training]]
     * [[AN4CTCTrain]]
     * [[Network]]
