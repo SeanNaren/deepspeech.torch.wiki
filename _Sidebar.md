@@ -3,13 +3,13 @@
 * [[AN4 Setup]]
 * [[Running]]
 
-**General Guide (Coming soon)**
+**[[General Guide]] (Coming soon)**
 * [[Architecture]]
 * [[Dataset]]
 * [[Evaluation]]
 * [[Validation]]
 
-**Technical Documentation  (Coming soon)**
+**[[Technical Documentation]]  (Coming soon)**
 * [[Overview]]
   * [[Dataset]]
     * [[Preparation of Dataset]]
