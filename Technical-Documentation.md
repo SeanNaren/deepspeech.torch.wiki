@@ -1,0 +1,18 @@
+In this section we describe the purpose and functionality of classes used in the project, as well as discuss how certain aspects such as the architecture or dataset can be extended/modified.
+
+* [[Overview]]
+  * [[Dataset]]
+    * [[Preparation of Dataset]]
+    * [[Mapper]]
+    * [[Loader]]
+    * [[Adding Custom Datasets]]
+  * [[Training]]
+    * [[AN4CTCTrain]]
+    * [[Network]]
+    * [[Validation]]
+  * [[Testing]]
+    * [[AN4CTCTest]]  
+    * [[Evaluation]]
+  * [[Network Architecture]]
+    * [[DeepSpeechModel]]  
+    * [[Custom RNN Modules]]
