@@ -3,7 +3,7 @@
 * [[AN4 Setup]]
 * [[Running]]
 
-**[[General Guide]] (Coming soon)**
+**[[General Guide]]**
 * [[Architecture]]
 * [[AN4 Dataset]]
 * [[Evaluation/Validation]]
