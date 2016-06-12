@@ -6,8 +6,7 @@
 **[[General Guide]] (Coming soon)**
 * [[Architecture]]
 * [[AN4 Dataset]]
-* [[Evaluation]]
-* [[Validation]]
+* [[Evaluation/Validation]]
 
 **[[Technical Documentation]]  (Coming soon)**
 * [[Overview]]
