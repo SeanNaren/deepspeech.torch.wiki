@@ -1,6 +1,6 @@
 This class is the main script that handles the training of the network using the AN4 database. A number of parameters have been configured for the Network class in line with the AN4 database as described below.
 
-```
+```lua
 local networkParams = {
     loadModel = false, -- Since this is training, we do not want to load the model
     saveModel = true, 
