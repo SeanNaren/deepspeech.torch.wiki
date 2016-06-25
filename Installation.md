@@ -94,6 +94,12 @@ cd lmdb.torch
 luarocks make
 ```
 
+Note: sometimes the above doesn't work, if on Ubuntu 14.04 below can install LMDB as well:
+
+```
+sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev
+```
+
 It is also suggested to update the following libraries:
 ```
 luarocks install torch
