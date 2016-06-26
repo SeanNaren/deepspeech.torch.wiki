@@ -9,22 +9,9 @@
 * [[Evaluation/Validation]]
 
 **[[Technical Documentation]]**
-* [[Overview]]
-  * [[Dataset]]
-    * [[Preparation of Dataset]]
-    * [[Mapper]]
-    * [[Loader]]
-    * [[Adding Custom Datasets]]
-  * [[Training]]
-    * [[AN4CTCTrain]]
-    * [[Network]]
-    * [[Validation]]
-  * [[Testing]]
-    * [[AN4CTCTest]]  
-    * [[Evaluation]]
-  * [[Network Architecture]]
-    * [[DeepSpeechModel]]  
-    * [[Custom RNN Modules]]
+
+**[[Customization]]**
+ * [[Adding Custom Datasets]]
 
 **Future Work (Coming soon)**
 
