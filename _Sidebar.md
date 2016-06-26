@@ -8,7 +8,7 @@
 * [[AN4 Dataset]]
 * [[Evaluation/Validation]]
 
-**[[Technical Documentation]]  (Coming soon)**
+**[[Technical Documentation]]**
 * [[Overview]]
   * [[Dataset]]
     * [[Preparation of Dataset]]
