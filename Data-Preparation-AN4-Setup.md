@@ -1,0 +1,50 @@
+##AN4 Audio Database
+
+[AN4](http://www.speech.cs.cmu.edu/databases/an4/) is a small audio dataset that is used as an example to show how a dataset can be implemented.
+
+The main branch uses the AN4 dataset which is roughly 50 minutes of training data. In contrast in Baidus' DeepSpeech2 paper, they used roughly 8000 hours of training data. The dataset provides a good sample to achieve deterministic results to scale up with larger datasets.
+
+The input data is spectrogram information that is transformed using [Soumith's audio library](https://github.com/soumith/lua---audio) which can accept multiple audio formats. We use a window size and stride to modify the overlap of the spectrogram. The window size and stride in the project were chosen based on observations and testing however are subject to change. 
+
+The training dataset and validation dataset both follow the same pattern. Required from the dataset is the truth labels, the truth transcription and the audio spectrogram data to feed into the network. Since the prediction are from the English alphabet the truth labels are between 0 to 27 where 0 is a [CTC Blank](https://github.com/baidu-research/warp-ctc/blob/master/torch_binding/TUTORIAL.md) and 27 is a space character. The truth transcription is used for evaluation or validation. An example is below.
+
+```lua
+audio input: 128 x 500 Tensor -- the audio data (frequency x time)
+truth text: 'deep speech is cool' -- The truth text used in evaluations/validation
+truth label: {4,5,5,16,27,19,16,5,5,3,8,27,9,19,3,15,12} -- The label used in training
+```
+
+To allow online loading, the project uses [LMDB](https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database). This allows the training data to be quickly accessed in parallel for multi-gpu support as well as for large datasets bigger than memory size.
+
+##AN4 Setup
+
+We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
+
+```
+cd prepare_an4
+wget http://www.speech.cs.cmu.edu/databases/an4/an4_sphere.tar.gz # download the dataset
+tar -xzvf an4_sphere.tar.gz
+th FormatAN4.lua -rootPath an4 -newPath dataset -move # puts an4 into the correct format under folder 'dataset'
+cd ..
+th MakeLMDB.lua -rootPath prepare_an4/dataset -lmdbPath prepare_an4/lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000
+```
+
+**Warning** the `-move` flag for FormatAN4 will move the audio files to the correct place. The default will copy.
+
+How to run is explained [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Running).
+
+## Adding new dataset
+
+Any dataset has to be formatted into a specific folder structure described below:
+
+`<root><train/test><datasetname><filename.wav/filename.txt>`
+
+An example would be:
+
+`dataset/train/an4/fash.wav` and `dataset/train/an4/fash.txt` for the audio file and transcript file.
+
+The transcript file has one line representing the transcript said in the audio file.
+
+To format the data you can modify the FormatAN4.lua script to handle your own dataset.
+
+Once this is done, use the MakeLMDB script like above to create the LMDB dataset. This can be now used in training.
