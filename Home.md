@@ -6,4 +6,3 @@ Pages to get started:
 * [Installation](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Installation#installation)
 * [General Guide](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/General-Guide)
 * [Technical Documentation](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Technical-Documentation)
-* Future work (coming soon)
