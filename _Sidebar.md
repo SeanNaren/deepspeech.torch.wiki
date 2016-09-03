@@ -1,6 +1,6 @@
 **Getting started**
 * [[Installation]]
-* [[AN4 Setup]]
+* [[Data Preparation/AN4 Setup]]
 * [[Running]]
 
 **[[General Guide]]**
@@ -9,11 +9,6 @@
 * [[Evaluation/Validation]]
 
 **[[Technical Documentation]]**
-
-**[[Customization]]**
- * [[Adding Custom Datasets]]
-
-**Future Work (Coming soon)**
 
 **Licenses**
 * [MIT License](../blob/master/LICENSE.md)
