@@ -77,6 +77,16 @@ luarocks install nnx
 luarocks install xlua
 ```
 
+[threads](https://github.com/torch/threads): Threads for Lua and LuaJIT</a>:
+```
+luarocks install threads
+```
+
+[lua---parallel](https://github.com/clementfarabet/lua---parallel): A (simple) parallel computing framework for Lua</a>:
+```
+luarocks install parallel
+```
+
 [nngraph](https://github.com/torch/nngraph): Graph Computation for nn</a>:
 ```
 luarocks install nngraph
