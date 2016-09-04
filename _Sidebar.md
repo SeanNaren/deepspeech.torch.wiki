@@ -1,6 +1,6 @@
 **Getting started**
 * [[Installation]]
-* [[Data Preparation/AN4 Setup]]
+* [[Data Preparation]]
 * [[Running]]
 
 **[[General Guide]]**
