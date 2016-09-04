@@ -21,15 +21,41 @@ To allow online loading, the project uses [LMDB](https://en.wikipedia.org/wiki/L
 We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
 
 ```
-cd prepare_an4
+cd prepare_datasets
 wget http://www.speech.cs.cmu.edu/databases/an4/an4_sphere.tar.gz # download the dataset
 tar -xzvf an4_sphere.tar.gz
-th FormatAN4.lua -rootPath an4 -newPath dataset -move # puts an4 into the correct format under folder 'dataset'
+th FormatAN4.lua -rootPath an4 -newPath an4_dataset # puts an4 into the correct format under folder 'dataset'
 cd ..
-th MakeLMDB.lua -rootPath prepare_an4/dataset -lmdbPath prepare_an4/lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000
+th MakeLMDB.lua -rootPath prepare_datasets/an4_dataset -lmdbPath prepare_datasets/an4_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000
 ```
 
-**Warning** the `-move` flag for FormatAN4 will move the audio files to the correct place. The default will copy.
+##LibriSpeech Setup
+
+We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
+
+There are multiple tar files of data available. Get all the tar files you require from [here](http://www.openslr.org/12/). In our example we only use dev-clean and test-clean. You can download as many as you want and add them to the train and test folders as described below for our train and test folders.
+
+```
+cd prepare_datasets
+wget http://www.openslr.org/resources/12/dev-clean.tar.gz # download the dataset
+wget http://www.openslr.org/resources/12/test-clean.tar.gz
+tar -xzvf dev-clean.tar.gz
+tar -xzvf test-clean.tar.gz
+mkdir LibriSpeech
+cd LibriSpeech
+mkdir train
+mkdir test
+mv dev-clean train/
+mv test-clean test/
+cd ..
+th FormatLibriSpeech.lua -rootPath LibriSpeech -newPath libri_dataset -threads 8
+cd ..
+th MakeLMDB.lua -rootPath prepare_datasets/libri_dataset -lmdbPath prepare_datasets/libri_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000 -processes 16
+```
+
+You can configure the number of concurrent processes and threads as above.
+
+**Warning** the `-move` flag will move the audio files to the correct place if you don't want to copy when we format the dataset. The default will copy.
 
 How to run is explained [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Running).
 
