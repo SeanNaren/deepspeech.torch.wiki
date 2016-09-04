@@ -4,5 +4,6 @@ The project aims to deliver end-to-end speech recognition based on deep neural n
 
 Pages to get started:
 * [Installation](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Installation#installation)
+* [Data Preparation](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Data-Preparation)
 * [General Guide](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/General-Guide)
 * [Technical Documentation](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Technical-Documentation)
