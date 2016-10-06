@@ -50,7 +50,7 @@ mv test-clean test/
 cd ..
 th FormatLibriSpeech.lua -rootPath LibriSpeech -newPath libri_dataset -threads 8
 cd ..
-th MakeLMDB.lua -rootPath prepare_datasets/libri_dataset -lmdbPath prepare_datasets/libri_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000 -processes 16
+th MakeLMDB.lua -rootPath prepare_datasets/libri_dataset -lmdbPath prepare_datasets/libri_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000 -processes 16 -audioExtension flac
 ```
 
 You can configure the number of concurrent processes and threads as above.
