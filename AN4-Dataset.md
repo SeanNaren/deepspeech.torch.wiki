@@ -7,7 +7,7 @@ The training dataset and validation dataset both follow the same pattern. Requir
 ```lua
 audio input: 128 x 500 Tensor -- the audio data (frequency x time)
 truth text: 'deep speech is cool' -- The truth text used in evaluations/validation
-truth label: {4,5,5,16,27,19,16,5,5,3,8,27,9,19,3,15,12} -- The label used in training
+truth label: {4,5,5,16,27,19,16,5,5,3,8,27,9,19,27,3,15,15,12} -- The label used in training
 ```
 
 To allow online loading, the project uses [LMDB](https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database). This allows the training data to be quickly accessed in parallel for multi-gpu support as well as for large datasets bigger than memory size. Information how to add custom datasets using LMDB can be read [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Adding-Custom-Datasets).
