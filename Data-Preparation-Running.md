@@ -53,6 +53,14 @@ cd ..
 th MakeLMDB.lua -rootPath prepare_datasets/libri_dataset -lmdbPath prepare_datasets/libri_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000 -processes $(nproc) -audioExtension flac
 ```
 
+### Running
+
+To execute (based on the parameters above, you may need to change it for your run paths etc) on LibriSpeech, use the following command:
+
+```
+th Train.lua -hiddenSize 600 -LSTM -nbOfHiddenLayers 5 -epochSave -learningRateAnnealing 1.2 -trainingSetLMDBPath prepare_datasets/libri_lmdb/train/ -validationSetLMDBPath prepare_datasets/libri_lmdb/test/
+```
+
 You can configure the number of concurrent processes and threads as above.
 
 **Warning** the `-move` flag will move the audio files to the correct place if you don't want to copy when we format the dataset. The default will copy.
