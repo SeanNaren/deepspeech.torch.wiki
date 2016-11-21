@@ -1,6 +1,6 @@
 **Getting started**
 * [[Installation]]
-* [[Data Preparation/Running]]
+* [[Data Preparation And Running]]
 
 **[[General Guide]]**
 * [[Architecture]]
