@@ -29,6 +29,11 @@ cd ..
 th MakeLMDB.lua -rootPath prepare_datasets/an4_dataset -lmdbPath prepare_datasets/an4_lmdb -windowSize 0.02 -stride 0.01 -sampleRate 16000
 ```
 
+To run use the following command (based on the above paths):
+
+```
+th Train.lua
+```
 ##LibriSpeech Setup
 
 We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
@@ -64,8 +69,6 @@ To execute (based on the parameters above, you may need to change it for your ru
 ```
 th Train.lua -hiddenSize 600 -LSTM -nbOfHiddenLayers 5 -epochSave -learningRateAnnealing 1.2 -trainingSetLMDBPath prepare_datasets/libri_lmdb/train/ -validationSetLMDBPath prepare_datasets/libri_lmdb/test/
 ```
-
-How to run is explained [here](https://github.com/SeanNaren/CTCSpeechRecognition/wiki/Running).
 
 ## Adding new dataset
 
