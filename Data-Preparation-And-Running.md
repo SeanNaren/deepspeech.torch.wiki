@@ -64,10 +64,16 @@ You can configure the number of concurrent processes and threads as above.
 
 ### Running
 
-To execute (based on the parameters above, you may need to change it for your run paths etc) on LibriSpeech, use the following command:
+To execute (based on the parameters above, you may need to change it for your run paths, GPUs etc) on LibriSpeech, there are two commands, one for a lightweight model which is easier to train, and one for a pure DeepSpeech model:
 
+**Lightweight**
 ```
-th Train.lua -hiddenSize 600 -LSTM -nbOfHiddenLayers 5 -epochSave -learningRateAnnealing 1.2 -trainingSetLMDBPath prepare_datasets/libri_lmdb/train/ -validationSetLMDBPath prepare_datasets/libri_lmdb/test/
+th Train.lua -hiddenSize 600 -LSTM -nbOfHiddenLayers 5 -epochSave -learningRateAnnealing 1.1 -trainingSetLMDBPath prepare_datasets/libri_lmdb/train/ -validationSetLMDBPath prepare_datasets/libri_lmdb/test/
+```
+
+**DeepSpeech**
+```
+th Train.lua -epochSave -learningRateAnnealing 1.1 -trainingSetLMDBPath prepare_datasets/libri_lmdb/train/ -validationSetLMDBPath prepare_datasets/libri_lmdb/test/
 ```
 
 ## Adding new dataset
