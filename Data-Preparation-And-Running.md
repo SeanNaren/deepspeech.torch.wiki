@@ -1,4 +1,4 @@
-##AN4 Audio Database
+## AN4 Audio Database
 
 [AN4](http://www.speech.cs.cmu.edu/databases/an4/) is a small audio dataset that is used as an example to show how a dataset can be implemented.
 
@@ -16,7 +16,7 @@ truth label: {4,5,5,16,27,19,16,5,5,3,8,27,9,19,3,15,12} -- The label used in tr
 
 To allow online loading, the project uses [LMDB](https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database). This allows the training data to be quickly accessed in parallel for multi-gpu support as well as for large datasets bigger than memory size.
 
-##AN4 Setup
+### AN4 Setup
 
 We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
 
@@ -34,7 +34,7 @@ To run use the following command (based on the above paths):
 ```
 th Train.lua
 ```
-##LibriSpeech Setup
+## LibriSpeech Setup
 
 We assume you will be using 16khz and a window size of 0.02s and stride of 0.01s for the spectrograms. This can be configured and is shown below.
 
@@ -91,3 +91,19 @@ The transcript file has one line representing the transcript said in the audio f
 To format the data you can modify the FormatAN4.lua script to handle your own dataset.
 
 Once this is done, use the MakeLMDB script like above to create the LMDB dataset. This can be now used in training.
+
+## Predictions
+
+Once a model is trained, you can use the `Predict.lua` script to make predictions on audio files like below:
+
+```
+th Predict.lua -modelPath /path/to/model.t7 -audioPath /path/to/audio.wav -dictionaryPath ./dictionary opt.nGPU 1
+```
+
+Note that:
+* If you trained the model on the GPU, there is no CPU support available since this uses cuDNN.
+* Make sure the sample rate of the audio is 16khz, or whatever you set this to. If you have changed values such as the spectrogram window size and stride, you must add them as parameters to the predict script. A sample way to change your sample rate on audio is:
+
+```
+sox input.wav output.wav -sample_rate 16000 -channels 1
+```
