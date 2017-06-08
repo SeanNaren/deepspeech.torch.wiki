@@ -1,4 +1,4 @@
-This installation assumes you are willing to install CUDA 7.5 AND [cudnn](https://developer.nvidia.com/cudnn) R5
+This installation assumes you are willing to install CUDA 7.5+ AND [cudnn](https://developer.nvidia.com/cudnn) R5
 (for GPU support which is default, however there is CPU support). How to install these are described below.
 
 ## Torch and CUDA
@@ -36,7 +36,6 @@ For CUDA implementation (make sure to install these via luarocks first before in
 ```
 luarocks install cutorch
 luarocks install cunn
-luarocks install cunnx
 ```
 
 To install the Baidu warp-ctc library:
